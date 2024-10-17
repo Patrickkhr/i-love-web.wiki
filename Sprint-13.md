@@ -1,5 +1,3 @@
-Welcome to the i-love-web wiki!
- 
 ## Leervragen
  
 * Aan het einde van deze sprint wil ik weten wat Sveltekit is en hoe ik het moet gebruiken.  
