@@ -29,8 +29,29 @@ We love web met Dion Pieters
 
 
 
-
 ## Week 2 21okt/25okt
+
+Opzet Remix met Contentful
+
+1. Remix Javascript opzet:   
+```npx create-remix@latest --template remix-run/remix/templates/remix-javascript```    
+Github install (optional)    
+Install dependances
+
+2. Uninstall Tailwind:   
+```npm uninstall tailwindcss postcss autoprefixer```      
+```rm tailwind.config.js postcss.config.js```    
+Verander de CSS in de root.jsx en het bestandsnaam.
+
+3. Install Contentful:   
+```npm install contentful```     
+Maak een contentful.server.js     
+Maak een .env file met ```CONTENTFUL_SPACE_ID="" CONTENTFUL_ACCESS_TOKEN=""```
+
+4. Install Contentful Rich text field    
+```npm install @contentful/rich-text-react-renderer```
+  
+
 
 ## Week 3 28okt/1nov
 
