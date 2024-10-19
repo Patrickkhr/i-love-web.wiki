@@ -50,6 +50,10 @@ Maak een .env file met ```CONTENTFUL_SPACE_ID="" CONTENTFUL_ACCESS_TOKEN=""```
 
 4. Install Contentful Rich text field    
 ```npm install @contentful/rich-text-react-renderer```
+
+5. GrapQL Testen    
+```https://graphql.contentful.com/content/v1/spaces/your_space_id/explore?access_token=your_access_token```
+
   
 
 
